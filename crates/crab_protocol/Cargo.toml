@@ -16,7 +16,7 @@ strum.workspace = true
 bitfield-struct.workspace = true
 evenio.workspace = true
 flate2.workspace = true
-libdeflater = "1.23.0"
+libdeflater = "1.27.1"
 
 crab_macros = { path = "../crab_macros" }
 crab_text = { path = "../crab_text" }
